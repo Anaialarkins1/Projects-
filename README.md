@@ -1,21 +1,25 @@
-# Creating C++ programs in Codio
+# Portfolio
 
-### Make a new file
-Use **File > New File...** or right-click in the file tree to create a new file. You can right-click in the file tree to rename or delete files.
+# Hi, I'm Anaia! 👋
 
-As Codio detects which file is in focus, simply put your cursor into whichever code editor you want to compile and run.
+Computer Science student at Florida A&M University.
 
-### Compile, Run or Both
-Use the Run button (that looks like a Rocketship) to Compile and Run the file your cursor is in.
+I'm interested in:
+- Software Engineering
+- Game Development
+- Interactive Technology
 
-![](https://global.codio.com/platform/readme.resources/RunMenuJava.png)
+## Featured Projects
 
-Use the drop-down arrow to the right of the "Compile & Run" option to change the button to just Compile or just Run.
+- [Tic Tac Toe](https://github.com/Anaialarkins1/Tic-Tac-Toe/tree/main)
+- [Rattler Rec](https://github.com/Anaialarkins1/Rattler-Rec)
+- [Event Coordinator](https://github.com/Anaialarkins1/Event-Coordinator)
+- [Python Project](https://github.com/Anaialarkins1/MyFinalProjectPython/tree/main)
 
-### Debug your Code
-Use the "Debug Current File" on the far right of the top menu bar to launch the debugger targeting the file your cursor is in.
+## Technical Skills
 
-### Reconfigure your Panels for easier development
-Use the **View > Panels** menu on the top tool bar to segment your screen.
+C++ | JavaScript | Python | SQL
 
-Simply drag the tab of the file or terminal (the part with the name) you want to move into the new panel.
+## Connect With Me
+
+[LinkedIn](https://www.linkedin.com/in/anaialarkins/) 
