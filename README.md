@@ -15,6 +15,7 @@ I'm interested in:
 - [Rattler Rec](https://github.com/Anaialarkins1/Rattler-Rec)
 - [Event Coordinator](https://github.com/Anaialarkins1/Event-Coordinator)
 - [Python Project](https://github.com/Anaialarkins1/MyFinalProjectPython/tree/main)
+- [Student Enrollment Manager](https://github.com/Anaialarkins1/Enrollment-Manager/tree/main)
 
 ## Technical Skills
 
