@@ -2,14 +2,14 @@
 
 # Hi, I'm Anaia! 👋
 
-Computer Science student at Florida A&M University.
+Computer Science student at Florida A&M University 👩🏾‍💻.
 
 I'm interested in:
 - Software Engineering
 - Game Development
 - Interactive Technology
 
-## Featured Projects
+## Featured Projects 💫
 
 - [Tic Tac Toe](https://github.com/Anaialarkins1/Tic-Tac-Toe/tree/main)
 - [Rattler Rec](https://github.com/Anaialarkins1/Rattler-Rec)
